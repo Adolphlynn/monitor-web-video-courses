@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Video Course Monitor"
+  short_description: "Safely monitor and advance authorized video courses"
+  default_prompt: "Use $monitor-web-video-courses to monitor and safely advance my authorized web video courses."
